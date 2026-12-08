@@ -1,0 +1,506 @@
+[
+ {
+  "n": 1,
+  "claim": "AIR 312 — AIIMS Delhi",
+  "score": "700",
+  "college": "AIIMS Delhi",
+  "year": 2024,
+  "bit": "8 months",
+  "flags": [
+   {
+    "k": "time",
+    "t": "\"8 months\" before NEET 2024 means starting around Sept 2023. The earliest archived copy of educato.ai is from April 2024."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "claim": "Cleared NEET — Punjab rank 4",
+  "score": "692",
+  "college": "Dayanand Medical College Ludhiana",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "claim": "Karnataka rank 7",
+  "score": "688",
+  "college": "Bangalore Medical College",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "claim": "AIR 1,891 — first attempt",
+  "score": "676",
+  "college": "Sri Ramachandra Medical College Chennai",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "claim": "Scored 672/720",
+  "score": "672",
+  "college": "NIMHANS Bengaluru",
+  "year": 2023,
+  "bit": "",
+  "flags": [
+   {
+    "k": "time",
+    "t": "A NEET 2023 result. The earliest archived copy of educato.ai is from April 2024, almost a year after that exam."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "claim": "Scored 668 — Tamil Nadu rank 3",
+  "score": "668",
+  "college": "Madras Medical College",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "claim": "AIR 2,780 — government seat secured",
+  "score": "660",
+  "college": "Calicut Medical College",
+  "year": 2024,
+  "bit": "18 months",
+  "flags": [
+   {
+    "k": "time",
+    "t": "\"18 months\" before NEET 2024 means starting around Nov 2022. The earliest archived copy of educato.ai is from April 2024."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "claim": "Cleared NEET after 2 drops",
+  "score": "648",
+  "college": "MLN Medical College Prayagraj",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "claim": "Cleared NEET in first attempt",
+  "score": "640",
+  "college": "Government Medical College Trivandrum",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "claim": "Cracked NEET without coaching",
+  "score": "620",
+  "college": "IGIMS Patna",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "claim": "Scored 685/720",
+  "score": "685",
+  "college": "KGMU Lucknow",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "claim": "Dropper who finally cracked it",
+  "score": "671",
+  "college": "SMS Medical College Jaipur",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "claim": "AIR 891 — Top 1000",
+  "score": "695",
+  "college": "AIIMS Bhopal",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "claim": "Scored 659/720",
+  "score": "659",
+  "college": "MAMC New Delhi",
+  "year": 2023,
+  "bit": "",
+  "flags": [
+   {
+    "k": "time",
+    "t": "A NEET 2023 result. The earliest archived copy of educato.ai is from April 2024, almost a year after that exam."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "claim": "From 480 to 642 in one year",
+  "score": "642",
+  "college": "Osmania Medical College",
+  "year": 2024,
+  "bit": "After 6 months of daily use",
+  "flags": [
+   {
+    "k": "math",
+    "t": "The headline says one year. The quote says six months."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "claim": "Gujarat state topper",
+  "score": "710",
+  "college": "B.J. Medical College Ahmedabad",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "claim": "AIR 2,140",
+  "score": "678",
+  "college": "King George's Medical University",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "claim": "Cleared in first attempt (Class 12)",
+  "score": "635",
+  "college": "Government Medical College Nagpur",
+  "year": 2024,
+  "bit": "Started using this in Class 11",
+  "flags": [
+   {
+    "k": "time",
+    "t": "\"Started using this in Class 11\" for a 2024 exam means starting in 2022. The earliest archived copy of educato.ai is from April 2024."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "claim": "West Bengal topper — AIR 567",
+  "score": "703",
+  "college": "Medical College Kolkata",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "claim": "Scored 645 in 10 months",
+  "score": "645",
+  "college": "Stanley Medical College Chennai",
+  "year": 2024,
+  "bit": "Started from scratch in February and took the May exam. 10 months",
+  "flags": [
+   {
+    "k": "time",
+    "t": "10 months before NEET 2024 is mid 2023. The earliest archived copy of educato.ai is from April 2024."
+   },
+   {
+    "k": "math",
+    "t": "\"Started from scratch in February and took the May exam\" is three months, but the headline says 10."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 21,
+  "claim": "AIR 1,432",
+  "score": "683",
+  "college": "Seth GS Medical College Mumbai",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 22,
+  "claim": "From dropout to MBBS",
+  "score": "618",
+  "college": "SN Medical College Agra",
+  "year": 2023,
+  "bit": "Two years of using Educato",
+  "flags": [
+   {
+    "k": "time",
+    "t": "A NEET 2023 result. The earliest archived copy of educato.ai is from April 2024, almost a year after that exam."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "claim": "Scored 661/720",
+  "score": "661",
+  "college": "PSG Medical College Coimbatore",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 24,
+  "claim": "Delhi student, AIR 743",
+  "score": "698",
+  "college": "UCMS Delhi",
+  "year": 2024,
+  "bit": "I was already attending Allen",
+  "flags": [
+   {
+    "k": "rival",
+    "t": "Gives a rival coaching brand (Allen) half the credit for the rank. Worth a second look before it runs in an ad."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 25,
+  "claim": "Cleared NEET — Kerala rank 12",
+  "score": "665",
+  "college": "Amrita Medical College Kochi",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 26,
+  "claim": "Scored 649 as a working student",
+  "score": "649",
+  "college": "Patna Medical College",
+  "year": 2023,
+  "bit": "The mobile app made it possible to study during commutes",
+  "flags": [
+   {
+    "k": "time",
+    "t": "A NEET 2023 result. The earliest archived copy of educato.ai is from April 2024, almost a year after that exam."
+   },
+   {
+    "k": "app",
+    "t": "Mentions the app. Educato's iPhone app first came out on 26 Feb 2026."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 27,
+  "claim": "Second dropper — finally cracked it",
+  "score": "643",
+  "college": "GSVM Medical College Kanpur",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "claim": "Scored 638 — Uttar Pradesh state quota",
+  "score": "638",
+  "college": "GR Medical College Gwalior",
+  "year": 2023,
+  "bit": "",
+  "flags": [
+   {
+    "k": "time",
+    "t": "A NEET 2023 result. The earliest archived copy of educato.ai is from April 2024, almost a year after that exam."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 29,
+  "claim": "Maharashtra rank 19",
+  "score": "669",
+  "college": "Grant Medical College Mumbai",
+  "year": 2024,
+  "bit": "every single Biology flashcard in this app",
+  "flags": [
+   {
+    "k": "app",
+    "t": "Mentions the app. Educato's iPhone app first came out on 26 Feb 2026."
+   },
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 30,
+  "claim": "Scored 657/720",
+  "score": "657",
+  "college": "Lady Hardinge Medical College Delhi",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 31,
+  "claim": "Cracked NEET — Haryana rank 6",
+  "score": "686",
+  "college": "PGIMS Rohtak",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ },
+ {
+  "n": 32,
+  "claim": "Scored 653 — Rajasthan rank 11",
+  "score": "653",
+  "college": "SMS Medical College Jaipur",
+  "year": 2024,
+  "bit": "",
+  "flags": [
+   {
+    "k": "ccpa",
+    "t": "Name + rank or score + college. Under CCPA's 2024 coaching-ad rules this needs written consent taken after the result, and the ad must say which course, how long, and whether it was paid."
+   }
+  ]
+ }
+]

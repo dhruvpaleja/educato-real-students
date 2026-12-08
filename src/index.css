@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@font-face { font-family: "Figtree"; src: url("./fonts/figtree.woff2") format("woff2"); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: "JBMono"; src: url("./fonts/jb400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+
+@theme {
+  --font-sans: "Figtree", -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JBMono", ui-monospace, monospace;
+  --color-ink: #3f3f3f;
+  --color-ink2: #2b2b2b;
+  --color-mute: #6b6560;
+  --color-line: #e8e1d5;
+  --color-cream: #faf6ee;
+  --color-sand: #f1eadc;
+  --color-paper: #ffffff;
+  --color-blue: #1a6fd0;
+  --color-blue2: #155cae;
+  --color-sky: #e7f0fb;
+  --color-sun: #f2d15a;
+  --color-coral: #f39b8f;
+  --color-rust: #b5582a;
+  --color-berry: #b8304a;
+  --color-teal: #2b7a73;
+}
+
+html { background: var(--color-cream); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-sans); overflow-x: hidden; }
+::selection { background: #1a6fd033; }
+
+.kin { font-weight: 800; letter-spacing: -0.05em; line-height: 0.95; }
+.mono { font-family: var(--font-mono); letter-spacing: 0; font-variant-ligatures: none; }
+.btn { display: inline-flex; align-items: center; gap: .5rem; border-radius: 14px; padding: .85rem 1.2rem; font-weight: 700; font-size: 15px; transition: transform .2s, background .2s, color .2s, border-color .2s; }
+.btn:hover { transform: translateY(-1px); }
+
+@keyframes marq { to { transform: translateX(-50%); } }
+.marq { animation: marq 55s linear infinite; }
+.marq:hover { animation-play-state: paused; }
+@keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
+.bob { animation: bob 4s ease-in-out infinite; }
+.scroll-thin { scrollbar-width: thin; scrollbar-color: #3f3f3f33 transparent; }
+
+@media (prefers-reduced-motion: reduce) { .marq, .bob { animation: none; } }
